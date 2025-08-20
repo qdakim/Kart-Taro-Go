@@ -1,8 +1,8 @@
-appId: 'helioslauncher'
-productName: 'Helios Launcher'
+appId: 'Kart-Taro-Go'
+productName: 'Kart Taro Go'
 artifactName: '${productName}-setup-${version}.${ext}'
 
-copyright: 'Copyright © 2018-2024 Daniel Scalzi'
+copyright: 'Copyright © 2025 gotiger (original author: © 2018-2025 Daniel Scalzi)'
 
 asar: true
 compression: 'maximum'
